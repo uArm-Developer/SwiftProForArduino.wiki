@@ -2,7 +2,7 @@
 
 [https://github.com/uArm-Developer/SwiftProForArduino/tree/Version_V4.0](https://github.com/uArm-Developer/SwiftProForArduino/tree/Version_V4.0 "source code")
 
-[新图片](images／1.png)
+[新图片](images/1.png)
 
 ## 2、import the library ##
 
