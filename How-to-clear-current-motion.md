@@ -3,7 +3,9 @@ If want to use this funtion, must make sure the firmware is v4.5.0 or later.
 
 # For Gcode cmd
 1.send "**S1000 V0**" string to suspend motion
+
 2.sned "**S1100**" string to clear motion buffer
+
 3.send "**S1000 V1**" string to restart motion
 
 # For python library
