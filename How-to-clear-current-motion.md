@@ -16,7 +16,7 @@ swift.set_position(x=200, y=0, z=0, speed=10)     # this must close wait system
 time.sleep(1)
 
 swift.send_cmd_sync(msg='S1000 V0')                # suspend motion
-
+time.sleep(1)
 swift.send_cmd_sync(msg='S1100')                   # clear motion buffer
-
+time.sleep(1)
 swift.send_cmd_sync(msg='S1000 V1')                # restart motion
