@@ -19,6 +19,9 @@ Applicable under the G1 G2201 G2204 G2205 instruction
 3.send "**0x18**" string to restart motion
 
 # For python library
+
+Applicable under the G0 G2202 G2206 instruction
+
 swift.set_position(x=200, y=0, z=150, speed=10, wait=True, timeout=10)  #init positon
 
 swift.set_position(x=200, y=0, z=0, speed=10)     # this must close wait system
@@ -34,3 +37,21 @@ swift.send_cmd_sync(msg='S1100')                   # clear motion buffer
 time.sleep(1)
 
 swift.send_cmd_sync(msg='S1000 V1')                # restart motion
+
+Applicable under the G1 G2201 G2204 G2205 instruction
+
+swift.set_position(x=200, y=0, z=150, speed=10, wait=True, timeout=10)  #init positon
+
+swift.set_position(x=200, y=0, z=0, speed=10)     # this must close wait system
+
+time.sleep(1)
+
+swift.send_cmd_sync(msg='!')                # suspend motion
+
+time.sleep(1)
+
+swift.send_cmd_sync(msg='0x18')                   # clear motion buffer
+
+time.sleep(1)
+
+swift.send_cmd_sync(msg='~')                # restart motion
