@@ -14,9 +14,10 @@ If want to use this funtion, must make sure the firmware is v4.5.0 or later.
 
 1.send "**!**" string to suspend motion
 
-2.sned "**~**" string to clear motion buffer
+2.send 0x18  to clear motion buffer
 
-3.send 0x18  to restart motion
+3.sned "**~**" string to restart motion
+
 
 # For python library
 
