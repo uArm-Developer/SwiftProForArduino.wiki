@@ -1,5 +1,5 @@
 #  Caution 
-If want to use this funtion, need to make sure the firmware is v4.5.0 or later.
+If you want to use this function, please make sure the firmware is v4.5.0 or later.
 
 # For Gcode cmd
 ### Applicable under the G0 G2202 G2206 instruction
