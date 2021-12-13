@@ -1,12 +1,12 @@
 #  Caution 
-If want to use this funtion, must make sure the firmware is v4.5.0 or later.
+If want to use this funtion, need to make sure the firmware is v4.5.0 or later.
 
 # For Gcode cmd
 ### Applicable under the G0 G2202 G2206 instruction
 
 1.send "**S1000 V0**" string to suspend motion
 
-2.sned "**S1100**" string to clear motion buffer
+2.send "**S1100**" string to clear motion buffer
 
 3.send "**S1000 V1**" string to restart motion
 
@@ -16,7 +16,7 @@ If want to use this funtion, must make sure the firmware is v4.5.0 or later.
 
 2.send 0x18  to clear motion buffer
 
-3.sned "**~**" string to restart motion
+3.send "**~**" string to restart motion
 
 
 # For python library
