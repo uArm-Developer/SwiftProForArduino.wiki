@@ -1,5 +1,5 @@
 # Caution 
-If want to use this funtion, must make sure the firmware is v4.5.0 or later.
+If you want to use this function, please make sure the firmware is v4.5.0 or later.
 
 # For Gcode cmd
 send "**S1000 V0**" string to suspend current motion
